@@ -1,2 +1,1 @@
-#Welcome to the Richard's note
-[这里是百度](http://www.baidu.com)
+#这里是Richard的私人Note
